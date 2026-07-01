@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Secrets
+.env.local
+.env
+
+# Data & model artifacts
+data/
+runs/
+reports/
+*.pt
+*.pth
+
+# OS
+.DS_Store
+Thumbs.db

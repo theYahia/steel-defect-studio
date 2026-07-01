@@ -1,0 +1,17 @@
+# Core runtime. On a local GPU box install a CUDA torch build FIRST:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# then: pip install -r requirements.txt
+ultralytics>=8.3.0
+streamlit>=1.40
+pillow>=10.0
+numpy>=1.26
+opencv-python-headless>=4.9
+pyyaml>=6.0
+huggingface_hub>=0.25
+reportlab>=4.0        # PDF inspection report
+requests>=2.31        # Ollama report backend (optional)
+
+# Depth layers — heavier, GPU-bound. Install when running those stages:
+#   anomalib>=2.2      # unsupervised anomaly detection (PatchCore/PaDiM) — see anomaly.py
+#   pip install "git+https://github.com/facebookresearch/sam2.git"   # few-shot — see fewshot.py
+#   openai>=1.0        # if using the OpenAI report backend instead of Ollama/template
