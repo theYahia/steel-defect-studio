@@ -139,3 +139,7 @@ Topic #14 from the Innopolis industrial-CV research sprint (heavy-max, composite
 ## License
 
 Code: MIT. Data: SteelDefectX (CC-BY-4.0). Weights derive from Ultralytics YOLO (AGPL-3.0).
+
+---
+
+Telegram: [@vhodvai](https://t.me/vhodvai)
